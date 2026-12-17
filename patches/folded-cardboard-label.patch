@@ -1,0 +1,11 @@
+--- a/Mods/NeoBulk/neogame.xml
++++ b/Mods/NeoBulk/neogame.xml
+@@ -636,7 +636,7 @@
+     </table>
+     <table name="ingredients">
+       <column name="nID">11</column>
+-      <column name="strName">travois cover folded cardboard</column>
++      <column name="strName">folded cardboard box</column>
+       <column name="strRequiredProps">8</column>
+       <column name="strForbidProps" />
+     </table>

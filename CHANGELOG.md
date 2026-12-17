@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.2
+
+- Display `folded cardboard box` instead of the internal travois-cover label on the String-Tied Recipe Packet and other recipes that use the same ingredient.
+- No changes to ingredient IDs, property matching, recipe requirements, or saved games.
+- The Windows package passed clean installs against final NSE 7.4.7 and 7.4.7test.
+
 ## v0.2.1 Windows installer refresh
 
 - Install NeoBulk on the final NSE 7.4.7 Windows build. The installer selects the matching data manifest by the patched game executable's SHA-256.

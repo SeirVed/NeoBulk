@@ -6,15 +6,17 @@
 
 [Full A4 reference guide (PDF)](docs/NeoBulk-A4-Reference.pdf)
 
-## Install on final NSE 7.4.7 for Windows
+## Install on NSE 7.4.7 for Windows
 
-Install the NSE 7.4.7 engine changes, extract the [NeoBulk v0.2.1 Windows ZIP](https://github.com/SeirVed/NeoBulk/releases/download/v0.2.1/NeoBulk-0.2.1-Windows.zip), then run the included installer in PowerShell with your game path.
+Install the NSE 7.4.7 engine changes, extract the [NeoBulk v0.2.2 Windows ZIP](https://raw.githubusercontent.com/SeirVed/NeoBulk/main/downloads/NeoBulk-0.2.2-Windows.zip), then run the included installer in PowerShell with your game path.
 
 ```powershell
 .\Install-NeoBulk.ps1 -GameDirectory 'C:\Games\NEO Scavenger'
 ```
 
-The current NeoUtils 0.2.6 requires the older NSE test engine. Use the final NSE executable to launch NeoBulk on final 7.4.7.
+The ZIP supports final NSE 7.4.7 and the older 7.4.7 test build. If you use the Field Journal, [NeoUtils v0.2.7](https://github.com/SeirVed/NeoUtils/releases/tag/v0.2.7) supports both engines.
+
+**Updating an unmodified v0.2.1 install:** With the game closed, back up `Mods/NeoBulk/neogame.xml` and `Mods/NeoBulk/neoutils-update.json`, then replace just those two files from the ZIP. Do not rerun the first-install script. If you have local edits, use the [one-line patch](patches/folded-cardboard-label.patch) instead of replacing your XML. The v0.2.2 ZIP is a manual download; release-based updaters do not see it yet.
 
 ## Install both mods on the older NSE test build for Windows
 
@@ -24,4 +26,4 @@ NeoBulk for NEO Scavenger Extended
 
 ## Windows installer refresh
 
-The v0.2.1 ZIP supports a clean installation on final NSE 7.4.7 and includes bottle storage. See the [changelog](CHANGELOG.md) for the compatibility changes and current NeoUtils requirement.
+See the [changelog](CHANGELOG.md) for package changes. TrainingMod is separate. This update does not migrate older saves.
