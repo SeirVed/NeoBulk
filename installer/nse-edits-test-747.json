@@ -1,0 +1,1327 @@
+[
+  {
+    "path": "Mods/NeoScavExtended/NSEaid/neogame.xml",
+    "edits": [
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "37",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "38",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "45",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "47",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "49",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "51",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "53",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "56",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:8,NSE:9,NSE:11,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:28,NSE:31,1,2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:8,NSE:9,NSE:11,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:28,NSE:31,1,2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "57",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,1,2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "62",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "94",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "96",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "141",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "168",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "170",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17,0:19,0:20,0:22,0:23,0:30,0:31",
+        "alsoAcceptBefore": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,2,0:33,0:34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "172",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,NSE:28,2",
+        "after": "0:1,0:2,0:13,NSE:1,NSE:11,NSE:15,NSE:23,NSE:28,2,NeoBulk:1"
+      }
+    ]
+  },
+  {
+    "path": "Mods/NeoScavExtended/NSEbattle/neogame.xml",
+    "edits": [
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "6",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:13,0:108,0:18,0:21,0:28,0:47,0:48,0:50,0:87,NSE:10,NSE:16,NSE:33,NSE:38",
+        "after": "0:9,0:10,0:13,0:108,0:18,0:21,0:28,0:47,0:48,0:50,0:87,NSE:10,NSE:16,NSE:33,NSE:38,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "7",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:13,0:15,0:18,0:21,0:28,0:47,0:48,0:50,0:87,NSE:10,NSE:16,NSE:33",
+        "after": "0:9,0:10,0:13,0:15,0:18,0:21,0:28,0:47,0:48,0:50,0:87,NSE:10,NSE:16,NSE:33,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "8",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:13,0:15,0:18,0:21,0:28,0:48,0:50,0:87,NSE:10,NSE:16,NSE:33",
+        "after": "0:9,0:10,0:13,0:15,0:18,0:21,0:28,0:48,0:50,0:87,NSE:10,NSE:16,NSE:33,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "9",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:13,0:108,0:18,0:21,0:28,0:48,0:50,0:87,NSE:10,NSE:33",
+        "after": "0:9,0:10,0:13,0:108,0:18,0:21,0:28,0:48,0:50,0:87,NSE:10,NSE:33,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "160",
+        "column": "aContentIDs",
+        "before": "NSE:28",
+        "after": "NSE:28,NeoBulk:1"
+      }
+    ]
+  },
+  {
+    "path": "Mods/NeoScavExtended/NSEfashion/neogame.xml",
+    "edits": [
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "5",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "6",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "7",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "8",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "9",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "10",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "11",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "27",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "28",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "29",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "30",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "36",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "37",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "39",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "40",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "49",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "60",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "64",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "75",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "76",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "77",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "79",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "80",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "81",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "83",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "94",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "95",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "96",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "97",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "100",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "101",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "102",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "103",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "105",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "106",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "107",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "108",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "109",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "115",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "116",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "119",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "120",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "143",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "144",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "145",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "150",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "151",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "152",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "154",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "159",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      }
+    ]
+  },
+  {
+    "path": "Mods/NeoScavExtended/NSExtended/neogame.xml",
+    "edits": [
+      {
+        "table": "ingredients",
+        "key": "nID",
+        "id": "60",
+        "column": "strRequiredProps",
+        "before": "0:9&0:10&0:108&65",
+        "after": "0:9&0:10&0:108&65&4"
+      },
+      {
+        "table": "ingredients",
+        "key": "nID",
+        "id": "208",
+        "column": "strForbidProps",
+        "before": "0:46&4&48",
+        "after": "0:46&4&48&0:31&46&47"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "9",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "10",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "15",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,27,28,30,31,32,33,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,27,28,30,31,32,33,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "17",
+        "column": "nFormatID",
+        "before": "28",
+        "after": "NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "20",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:15,0:18,0:21,0:28,0:48,0:50,0:75,0:87,10,13,16",
+        "after": "0:9,0:10,0:15,0:18,0:21,0:28,0:48,0:50,0:75,0:87,10,13,16,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "23",
+        "column": "aContentIDs",
+        "before": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "24",
+        "column": "aContentIDs",
+        "before": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "25",
+        "column": "aContentIDs",
+        "before": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "54",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "55",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "56",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "57",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "92",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,26,27,28,31,33,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,26,27,28,31,33,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "99",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,27,28,31,33,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,27,28,31,33,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "103",
+        "column": "aContentIDs",
+        "before": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,23,26,27,28,29,30,32,33,NSEa:1,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "117",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:19,0:20,0:21,0:22,0:33,0:34,0:36,5,6,8,9,11,17,18,19,20,21,23,24,25,28,31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:19,0:20,0:21,0:22,0:33,0:34,0:36,5,6,8,9,11,17,18,19,20,21,23,24,25,28,31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "120",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,0:39,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,26,27,28,30,31,32,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,0:39,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,26,27,28,30,31,32,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "121",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,0:39,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,26,27,28,30,31,32,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,0:39,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,25,26,27,28,30,31,32,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "124",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "125",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "150",
+        "column": "aContentIDs",
+        "before": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,25,26,27,28,30,32,33,NSEa:1,NSEa:3,NSEa:4",
+        "after": "0:3,0:9,0:14,0:18,0:25,0:29,0:37,0:38,0:39,2,3,4,5,6,7,8,12,14,16,20,21,22,25,26,27,28,30,32,33,NSEa:1,NSEa:3,NSEa:4,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "151",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:16,0:18,0:21,0:28,0:48,0:50,0:87,10,13,16,33,48",
+        "after": "0:9,0:10,0:16,0:18,0:21,0:28,0:48,0:50,0:87,10,13,16,33,48,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "162",
+        "column": "nFormatID",
+        "before": "28",
+        "after": "NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "171",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:15,0:18,0:21,0:28,0:48,0:50,0:58,0:87,4",
+        "after": "0:9,0:10,0:15,0:18,0:21,0:28,0:48,0:50,0:58,0:87,4,NeoBulk:12"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "171",
+        "column": "nFormatID",
+        "before": "28",
+        "after": "NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "180",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "193",
+        "column": "aContentIDs",
+        "before": "0:1,0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,1,6,8,9,11,12,17,18,19,21,23,28,31,NSEa:2",
+        "after": "0:1,0:2,0:8,0:9,0:13,0:19,0:20,0:21,0:22,0:23,0:30,0:31,0:33,0:34,0:36,0:37,1,6,8,9,11,12,17,18,19,21,23,28,31,NSEa:2,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "202",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "213",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:15,0:18,0:21,0:28,0:48,0:50,0:87,10",
+        "after": "0:9,0:10,0:15,0:18,0:21,0:28,0:48,0:50,0:87,10,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "215",
+        "column": "vProperties",
+        "before": "0:9,0:10,0:16,0:28,0:48,0:50,0:75,0:87,2,12,61,10",
+        "after": "0:9,0:10,0:16,0:28,0:48,0:50,0:75,0:87,2,12,61,10,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "229",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,17,18,19,21,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,17,18,19,21,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "233",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,17,18,19,21,23,25,27,28,31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,17,18,19,21,23,25,27,28,31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "275",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,17,18,19,21,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,5,6,8,9,11,17,18,19,21,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "295",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,5,6,8,9,11,12,17,18,19,20,21,22,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "297",
+        "column": "aContentIDs",
+        "before": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,17,18,19,21,23,27,28,31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "0:2,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,17,18,19,21,23,27,28,31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "324",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "325",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "326",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "327",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "328",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:18,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,4,5,6,7,8,9,11,12,14,16,17,18,19,20,21,22,23,24,25,27,28,31,33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "329",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,12,17,18,19,21,22,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,12,17,18,19,21,22,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "330",
+        "column": "aContentIDs",
+        "before": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,12,17,18,19,21,22,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "0:2,0:3,0:8,0:9,0:14,0:19,0:20,0:21,0:22,0:23,0:25,0:29,0:30,0:31,0:33,0:34,0:36,0:37,0:38,2,3,6,8,9,11,12,17,18,19,21,22,23,24,25,27,28,31,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "341",
+        "column": "vProperties",
+        "before": "0:17,0:28,0:46,0:48,0:50,0:75,0:87,2,12,61,65",
+        "after": "0:17,0:28,0:46,0:48,0:50,0:75,0:87,2,12,61,65,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "343",
+        "column": "vProperties",
+        "before": "0:17,0:28,0:48,0:50,0:75,0:87,2,12,33,61,65",
+        "after": "0:17,0:28,0:48,0:50,0:75,0:87,2,12,33,61,65,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "351",
+        "column": "vProperties",
+        "before": "0:1,0:37,0:46,0:48,0:50,0:65,0:87",
+        "after": "0:1,0:37,0:46,0:48,0:50,0:65,0:87,NeoBulk:8"
+      },
+      {
+        "table": "recipes",
+        "key": "nID",
+        "id": "27",
+        "column": "strConsumed",
+        "before": "1x0:30+1x37+1x0:80+1x60",
+        "after": "1x0:30+1x37+1x280+1x60"
+      },
+      {
+        "table": "ingredients",
+        "key": "nID",
+        "id": "280",
+        "insert": "<table name=\"ingredients\">\n      <column name=\"nID\">280</column>\n      <column name=\"strName\">crude tool handle</column>\n      <column name=\"strRequiredProps\">0:16&amp;0:13&amp;0:28&amp;0:60</column>\n      <column name=\"strForbidProps\">0:18</column>\n    </table>"
+      }
+    ]
+  },
+  {
+    "path": "Mods/NeoScavExtended/NSEoverride/data/itemtypes.xml",
+    "edits": [
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "1",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "4",
+        "column": "aContentIDs",
+        "before": "2,8,9,13,19,20,21,22,23,30,31,33,34,36,37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,8,9,13,19,20,21,22,23,30,31,33,34,36,37,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:23,NSE:24,NSE:25,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "24",
+        "column": "aContentIDs",
+        "before": "1,2,3,7,8,9,10,13,14,15,18,19,20,21,22,23,24,25,29,30,31,33,34,36,37,38,39,NSE:1,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:13,NSE:14,NSE:15,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "1,2,3,7,8,9,10,13,14,15,18,19,20,21,22,23,24,25,29,30,31,33,34,36,37,38,39,NSE:1,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:13,NSE:14,NSE:15,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "28",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "30",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "35",
+        "column": "aContentIDs",
+        "before": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2",
+        "after": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2,33,34,NSE:17,19,20,22,23,30,31",
+        "alsoAcceptBefore": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2,33,34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "40",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "42",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "73",
+        "column": "aContentIDs",
+        "before": "3,9,14,18,25,29,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:12,NSE:14,NSE:16,NSE:20,NSE:21,NSE:22,NSE:25,NSE:26,NSE:27,NSE:28,NSE:30,NSE:32,NSE:33,NSEa:1,NSEa:3,NSEa:4",
+        "after": "3,9,14,18,25,29,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:12,NSE:14,NSE:16,NSE:20,NSE:21,NSE:22,NSE:25,NSE:26,NSE:27,NSE:28,NSE:30,NSE:32,NSE:33,NSEa:1,NSEa:3,NSEa:4,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "90",
+        "column": "vProperties",
+        "before": "5,6,9,10,13,15,18,21,28,45,48,50,73,75,87,100,NSE:10,NSE:13,NSE:14,NSE:16,NSE:75",
+        "after": "5,6,9,10,13,15,18,21,28,45,48,50,73,75,87,100,NSE:10,NSE:13,NSE:14,NSE:16,NSE:75,NeoBulk:13"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "136",
+        "column": "aContentIDs",
+        "before": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2",
+        "after": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2,33,34,NSE:17,19,20,22,23,30,31",
+        "alsoAcceptBefore": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2,33,34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "150",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "151",
+        "column": "aContentIDs",
+        "before": "2,3,7,8,9,14,16,18,19,20,21,22,23,24,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:13,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,7,8,9,14,16,18,19,20,21,22,23,24,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:13,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "156",
+        "column": "vProperties",
+        "before": "9,17,36,48,50,NSEf:16",
+        "after": "9,17,36,48,50,NSEf:16,NeoBulk:6"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "205",
+        "column": "aContentIDs",
+        "before": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2",
+        "after": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2,33,34,NSE:17,19,20,22,23,30,31",
+        "alsoAcceptBefore": "1,2,13,NSE:1,NSE:11,NSE:15,NSE:23,NSEa:2,33,34,NSE:17"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "216",
+        "column": "aContentIDs",
+        "before": "2,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "268",
+        "column": "aContentIDs",
+        "before": "3,9,14,18,25,29,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:12,NSE:14,NSE:16,NSE:20,NSE:21,NSE:22,NSE:25,NSE:26,NSE:27,NSE:28,NSE:30,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4",
+        "after": "3,9,14,18,25,29,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:12,NSE:14,NSE:16,NSE:20,NSE:21,NSE:22,NSE:25,NSE:26,NSE:27,NSE:28,NSE:30,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "271",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:26,NSE:25,NSE:27,NSE:28,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:26,NSE:25,NSE:27,NSE:28,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "272",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "273",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:24,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:24,NSE:26,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "275",
+        "column": "vProperties",
+        "before": "8,17,28,36,48,55,78,87,102",
+        "after": "8,17,28,36,48,55,78,87,102,NeoBulk:5"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "276",
+        "column": "nFormatID",
+        "before": "NSE:28",
+        "after": "NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "286",
+        "column": "vProperties",
+        "before": "9,10,108,28,48,50,58,87,NSE:4,NSE:33,NSE:65",
+        "after": "9,10,108,28,48,50,58,87,NSE:4,NSE:33,NSE:65,NeoBulk:11"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "287",
+        "column": "aContentIDs",
+        "before": "33,34,NSE:17",
+        "after": "33,34,NSE:17,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "287",
+        "column": "aAttackModes",
+        "before": "20=34,20=35,20=NSEb:146,20=NSEb:54,21=34,21=35,21=NSEb:146,21=NSEb:54",
+        "after": "20=34,20=35,20=NSEb:146,20=NSEb:54,21=34,21=35,21=NSEb:146,21=NSEb:54,20=NeoBulk:1,20=NeoBulk:2,20=NeoBulk:3,20=NeoBulk:4,20=NeoBulk:5,20=0:4096,21=NeoBulk:1,21=NeoBulk:2,21=NeoBulk:3,21=NeoBulk:4,21=NeoBulk:5,21=0:4096"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "387",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "388",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "389",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "396",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "406",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:21,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "436",
+        "column": "vProperties",
+        "before": "6,9,15,18,21,28,36,48,50,58,87",
+        "after": "6,9,15,18,21,28,36,48,50,58,87,NeoBulk:15"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "436",
+        "column": "nFormatID",
+        "before": "NSE:28",
+        "after": "NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "451",
+        "column": "aContentIDs",
+        "before": "1,2,3,7,8,9,10,13,14,15,18,19,20,21,22,23,24,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:13,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "1,2,3,7,8,9,10,13,14,15,18,19,20,21,22,23,24,25,29,30,31,33,34,36,37,38,39,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:13,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:29,NSE:30,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "475",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:32,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "479",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:5,NSE:6,NSE:8,NSE:9,NSE:11,NSE:12,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "512",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:6,NSE:8,NSE:9,NSE:11,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1",
+        "after": "2,3,8,9,14,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:6,NSE:8,NSE:9,NSE:11,NSE:17,NSE:18,NSE:19,NSE:23,NSE:25,NSE:27,NSE:28,NSE:31,NSEa:1,NSEa:2,NSEb:1,NeoBulk:1"
+      },
+      {
+        "table": "itemtypes",
+        "key": "id",
+        "id": "516",
+        "column": "aContentIDs",
+        "before": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1",
+        "after": "2,3,8,9,14,18,19,20,21,22,23,25,29,30,31,33,34,36,37,38,NSE:2,NSE:3,NSE:4,NSE:5,NSE:6,NSE:7,NSE:8,NSE:9,NSE:11,NSE:12,NSE:14,NSE:16,NSE:17,NSE:18,NSE:19,NSE:20,NSE:21,NSE:22,NSE:23,NSE:24,NSE:25,NSE:27,NSE:28,NSE:31,NSE:33,NSEa:1,NSEa:2,NSEa:3,NSEa:4,NSEb:1,NeoBulk:1"
+      }
+    ]
+  },
+  {
+    "path": "Mods/NeoScavExtended/NSEoverride/data/attackmodes.xml",
+    "edits": [
+      {
+        "table": "attackmodes",
+        "key": "id",
+        "id": "4096",
+        "insert": "<table name=\"attackmodes\"><column name=\"id\">4096</column><column name=\"strName\">slung shaped slingstone</column><column name=\"strNotes\" /><column name=\"nRange\">22</column><column name=\"fDamageCut\">0.10</column><column name=\"fDamageBlunt\">1.00</column><column name=\"strChargeProfiles\">4096</column><column name=\"nPenetration\">0</column><column name=\"nType\">1</column><column name=\"strSnd\">cueThrow</column><column name=\"bTransfer\">1</column><column name=\"vAttackerConditions\">NSE:42x1,NSE:42x1</column><column name=\"strIMG\">0:AModeSling.png</column><column name=\"fMorale\">0.2</column><column name=\"strWieldPhrase\" /><column name=\"vAttackPhrases\" /></table>"
+      }
+    ]
+  },
+  {
+    "path": "Mods/NeoScavExtended/NSEoverride/data/chargeprofiles.xml",
+    "edits": [
+      {
+        "table": "chargeprofiles",
+        "key": "nID",
+        "id": "4096",
+        "insert": "<table name=\"chargeprofiles\"><column name=\"nID\">4096</column><column name=\"strName\">shaped slingstone</column><column name=\"strItemID\">NeoBulk:10.0</column><column name=\"fPerUse\">1</column><column name=\"fPerHour\">0</column><column name=\"fPerHourEquipped\">0</column><column name=\"fPerHex\">0</column><column name=\"bDegrade\">0</column></table>"
+      }
+    ]
+  },
+  {
+    "path": "Mods/NeoScavExtended/NSEoverride/data/treasuretable.xml",
+    "edits": [
+      {
+        "table": "treasuretable",
+        "key": "id",
+        "id": "23",
+        "column": "aTreasures",
+        "before": "NSE:26.4x1x1,NSE:340x1x1,NSE:342x1x1,NSE:346x1x1,NSE:348x1x1,NSE:350x1x1,27.0x1x1,412x1x1-2,NSEa:27.4x1x1,416x1x3-6,418x1x2-5,3.1x.1x1,NSE:46.8x.1x1,NSE:46.7x.1x1,NSE:7x.25x1,NSE:15.1x.1x1,NSE:46.25x.25x1,NSE:86.25x1x1-2",
+        "after": "NSE:26.4x1x1,NSE:340x1x1,NSE:342x1x1,NSE:346x1x1,NSE:348x1x1,NSE:350x1x1,27.0x1x1,412x1x1-2,NSEa:27.4x1x1,416x1x3-6,418x1x2-5,3.1x.1x1,NSE:46.8x.1x1,NSE:46.7x.1x1,NSE:7x.25x1,NSE:15.1x.1x1,NSE:46.25x.25x1,NSE:86.25x1x1-2,NeoBulk:30.0x.15x1"
+      }
+    ]
+  }
+]
