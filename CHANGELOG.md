@@ -1,5 +1,18 @@
 # Changelog
 
+## NeoBulk v0.2.3 for Windows
+
+### Furniture
+
+- The combined Windows installer enables vehicle-slot storage for the wooden crate, wooden dresser and work bench with NeoUtils Inventory. Remove the furniture to travel. Only the player can equip it.
+- For standalone NeoBulk installs, furniture stays in its normal slots. The open multitool and bone recipes work independently.
+
+### Other changes
+
+- Both shaped bone handle recipes accept whole animal and human bones.
+- The open Ravager multitool joins the three existing saws for NeoBulk sawing. Its closed form stays excluded.
+- The folded cardboard box label from 0.2.2 is retained. NeoUtils 0.2.9 translates NeoBulk display text in memory when Español is active.
+
 ## v0.2.2
 
 - Display `folded cardboard box` instead of the internal travois-cover label on the String-Tied Recipe Packet and other recipes that use the same ingredient.

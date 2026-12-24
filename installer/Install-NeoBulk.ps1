@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$GameDirectory, [switch]$ValidateOnly)
+param([Parameter(Mandatory=$true)][string]$GameDirectory, [switch]$ValidateOnly, [switch]$StationaryStorage)
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path -LiteralPath $GameDirectory).Path
 $exe = Join-Path $root 'NEOScavenger.exe'
@@ -43,6 +43,17 @@ foreach ($line in @($rows | Select-Object -Skip ($count+1))) {
     } else { $registered += $line }
 }
 $patches = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot $manifestName) -Encoding UTF8 | ConvertFrom-Json
+if ($StationaryStorage) {
+    $catalog = @($patches | Where-Object { $_.path -like '*/NSExtended/neogame.xml' })
+    if ($catalog.Count -ne 1) { throw 'Missing NSE storage catalog.' }
+    $ids = if ($manifestName -like '*test*') { 15,99,295 } else { 13,84,276 }
+    foreach ($itemId in $ids) {
+        $catalog[0].edits += [pscustomobject]@{
+            table='itemtypes'; key='id'; id=[string]$itemId; column='vEquipSlots'
+            before=''; after='207=0=0'
+        }
+    }
+}
 $documents = @{}
 foreach ($patch in $patches) {
     $path = Join-Path $root $patch.path
