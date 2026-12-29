@@ -1,5 +1,13 @@
 # Changelog
 
+## NeoBulk v0.2.4 for Windows
+
+- Add a validated official NSE 7.4.8 data profile while retaining both 7.4.7 profiles.
+- Preserve the new NSE 7.4.8 tactical knife property and new ingredients 280–290, assigning the NeoBulk crude tool handle ingredient to 291 in 7.4.8 only.
+- Treat executable hashes as identification rather than an absolute whitelist; unknown executables require exactly one matching data profile and every edit is checked before changes are written. Mixed known-engine/catalog versions are rejected.
+- Validate the complete mod-registration list, including the final row.
+- Standalone and optional stationary storage compatibility. No change to NeoBulk catalog or image content compared with 0.2.3; no automatic NSE or save migration.
+
 ## NeoBulk v0.2.3 for Windows
 
 ### Furniture
